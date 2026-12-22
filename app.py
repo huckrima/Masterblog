@@ -40,7 +40,7 @@ def add():
 
 
 
-@app.route('/delete/<int:post_id>')
+@app.route('/delete/<int:post_id>', methods=['POST'])
 def delete(post_id):
     dataservice.delete_blog_post(post_id)
     return redirect(url_for('index'))
